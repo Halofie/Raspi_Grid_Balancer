@@ -1,0 +1,10 @@
+# Simple Phase Monitor Dependencies
+
+# Core libraries
+pyserial==3.5
+
+# Hardware interfaces (for Raspberry Pi)
+spidev==3.6
+
+# Optional: For testing without hardware
+# RPi.GPIO==0.7.1  # Uncomment if using GPIO instead of SPI
